@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sobre - Aura Beauty Hair</title>
+  <link rel="stylesheet" href="../public/css/style.css">
+</head>
+<body>
+  <div>
+<nav class="site-nav">   <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0d0d0d, #1a1a1a, #2c2c2c);
+      color: #fff;
+      height: 100vh;
+    }
+
+    /* Navbar container */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      backdrop-filter: blur(10px);
+      background: rgba(20, 20, 20, 0.6);
+      border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      z-index: 1000;
+    }
+
+    /* Logo */
+    .logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #ffd700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-shadow: 0 0 10px #ffd700, 0 0 20px #ffbf00, 0 0 30px #ff9900;
+    }
+
+    /* Menu */
+    .menu {
+      display: flex;
+      gap: 30px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 500;
+      color: #fff;
+      position: relative;
+      transition: 0.3s;
+    }
+
+    .menu a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0;
+      height: 2px;
+      background: #ffd700;
+      box-shadow: 0 0 10px #ffd700, 0 0 20px #ffae00;
+      transition: 0.3s ease-in-out;
+    }
+
+    .menu a:hover {
+      color: #ffd700;
+      text-shadow: 0 0 10px #ffd700, 0 0 20px #ffae00;
+    }
+
+    .menu a:hover::after {
+      width: 100%;
+    }
+
+    /* Botão login */
+    .btn-login {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(90deg, #ffd700, #ffae00, #ff7b00);
+      color: #0f0f0f;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 15px #ffd700, 0 0 25px #ffae00;
+    }
+
+    .btn-login:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px #ffd700, 0 0 40px #ffae00, 0 0 60px #ff7b00;
+    }
+
+    /* Ajuste para mobile */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+      }
+
+      .menu {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+     <div class="logo">
+    <img src="../img/logo2.png" alt="Aura Beauty Logo">
+  </div>
+  <div class="menu">
+    <a href="../index.html">Início</a>
+    <a href="salao.html">Salão</a>
+    <a href="avaliacoes.html">Avaliações</a>
+    <a href="contato.html">Contato</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="trabalhos.html">Trabalhos</a>
+  </div>
+   
+  <a id="btn-register" href="register.html" class="btn-login">Cadastrar</a>
+<a id="btn-login" href="login.html" class="btn-login">Login</a>
+<span id="user-name" style="display:none; margin-right:10px; color:#ffd700;"></span>
+<button id="btn-logout" class="btn-login" style="display:none;">Sair</button>
+
+  </nav>
+
+</div>
+<div class="container">
+  <section>
+    <h1>Sobre Nós</h1>
+    <p>O Aura Beauty Hair é um salão moderno, criado para realçar a beleza de cada cliente.</p>
+  </section>
+</div>
+  
+</body>
+<script type="module" src="../js/script.js"></script>
+</html>
